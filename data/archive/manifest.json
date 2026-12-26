@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "files": {
+    "battles.jsonl.gz": {
+      "codec": "identity",
+      "size": 451145049,
+      "parts": [
+        {
+          "name": "battles.jsonl.gz.00000.part",
+          "size": 33554432,
+          "sha256": "21cdf1b9e453e8fda0d7d7bd974de55e61a1f0a3c2d01847bb98beae7fbd14d7"
+        },
+        {
+          "name": "battles.jsonl.gz.00001.part",
+          "size": 33554432,
+          "sha256": "bee2ef3a391b4cbe847df1138c42560cd8c3b6e41e7b1d5295bfacb46c1ef32b"
+        },
+        {
+          "name": "battles.jsonl.gz.00002.part",
+          "size": 33554432,
+          "sha256": "4d8dbde96090ed430a900959afca6f55d45f025546d33565147fafa6814c1cbd"
+        },
+        {
+          "name": "battles.jsonl.gz.00003.part",
+          "size": 33554432,
+          "sha256": "015ebd03614956da847f2191eeb3f5979470c6e3c00588d722ba75c45d4e069c"
+        },
+        {
+          "name": "battles.jsonl.gz.00004.part",
+          "size": 33554432,
+          "sha256": "e47ac8dd02f75dc5fc747c14eeca3784ad1f94610c12b69f6871bc978321cf6f"
+        },
+        {
+          "name": "battles.jsonl.gz.00005.part",
+          "size": 33554432,
+          "sha256": "ed8dc38c6aebeeef66d4ed507796c04a59d6ef71e7941db238436a8f0d0ccaa6"
+        },
+        {
+          "name": "battles.jsonl.gz.00006.part",
+          "size": 33554432,
+          "sha256": "b965d08b98d1c6925d960a7ea5cd54d6d9ced3b95aba02154a360da3d171a84f"
+        },
+        {
+          "name": "battles.jsonl.gz.00007.part",
+          "size": 33554432,
+          "sha256": "a860d8991722e878d920b460d0029df45652f81653e662ff74bf0f86b322796a"
+        },
+        {
+          "name": "battles.jsonl.gz.00008.part",
+          "size": 33554432,
+          "sha256": "c30d4bb52ca031fff7eecdd63108b2fd73e13ba49984ea2a54a7d38e458a743c"
+        },
+        {
+          "name": "battles.jsonl.gz.00009.part",
+          "size": 33554432,
+          "sha256": "4c42b4b0c880aee40103ac5451d7d49e98fa2199326e001c35ee28140f05496a"
+        },
+        {
+          "name": "battles.jsonl.gz.00010.part",
+          "size": 33554432,
+          "sha256": "3e1904866d90135f0303f5a37ddf5e266ea63b27cb20c8bcd34319106c51d368"
+        },
+        {
+          "name": "battles.jsonl.gz.00011.part",
+          "size": 33554432,
+          "sha256": "3130be5ac4fda7b585fec74879caacdd5a8211609c58d546b1fee9389fc853a0"
+        },
+        {
+          "name": "battles.jsonl.gz.00012.part",
+          "size": 33554432,
+          "sha256": "322bcdeffb3b0121b1a40e409d1e526f4b08f18965411efe7d70c6ecb27875e5"
+        },
+        {
+          "name": "battles.jsonl.gz.00013.part",
+          "size": 14937433,
+          "sha256": "b9bd57b10e22b3d534e316b80a13d6e70ee31711688441c760d291d25611ad73"
+        }
+      ]
+    },
+    "names.json": {
+      "codec": "gzip",
+      "size": 134685274,
+      "parts": [
+        {
+          "name": "names.json.00000.part",
+          "size": 33554432,
+          "sha256": "8f797d86357ab342dff23170b278a9e233b8d50f7f320acf3d0955609babe9d4"
+        },
+        {
+          "name": "names.json.00001.part",
+          "size": 33554432,
+          "sha256": "175ad14a21502f8a7439d8e148fd78464a32aa65dc07ee9c3b4f6dc24b1232d3"
+        },
+        {
+          "name": "names.json.00002.part",
+          "size": 11358555,
+          "sha256": "05c7e44b55e347909360e980473c80a03b5ad042c5a2d23639eebde6a29c265f"
+        }
+      ]
+    },
+    "brawlers.json": {
+      "codec": "gzip",
+      "size": 2101,
+      "parts": [
+        {
+          "name": "brawlers.json.00000.part",
+          "size": 755,
+          "sha256": "5b66dac34700e44dcec5cfc6c36ab2ea838f68d2f5a2d3b1e4fe456a9f4d786f"
+        }
+      ]
+    }
+  }
+}
